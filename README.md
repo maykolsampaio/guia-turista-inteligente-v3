@@ -47,6 +47,10 @@ criados e configurados separadamente. Para usar ChatOps ou notificações, defin
 as chaves de suporte e os endpoints do seu próprio ambiente, sem reutilizar
 credenciais de terceiros.
 
+Os fluxogramas, payloads e passos de configuração dos quatro workflows estão
+em [docs/workflows-n8n.md](docs/workflows-n8n.md). O documento é um blueprint;
+os exports JSON e as credenciais n8n não fazem parte deste repositório.
+
 As chaves de assinatura/autenticação devem ser configuradas de forma estável no
 ambiente de deploy. Sem configuração explícita, o backend gera chaves aleatórias
 para uso local, que mudam ao reiniciar o processo.
